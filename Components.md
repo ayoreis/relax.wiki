@@ -38,4 +38,4 @@ document.body.append(clickCounter);
 ```
 
 # Click counter
-`Decrement` 0 `Increment`
+`Decrement` 3 `Increment`
